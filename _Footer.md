@@ -1,1 +1,1 @@
-create by [looly](http://weibo.com/loolly), site: [Looly's Blog](http://www.xiaoleilu.com)
+Create by [Looly](http://weibo.com/loolly), site: [Looly's Blog](http://www.xiaoleilu.com)
