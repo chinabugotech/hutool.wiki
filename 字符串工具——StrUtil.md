@@ -2,7 +2,9 @@
 这个工具的用处类似于[Apache Commons Lang](http://commons.apache.org/)中的`StringUtil`，之所以使用`StrUtil`而不是使用`StringUtil`是因为前者更短，而且`Str`这个简写我想已经深入人心了，大家都知道是字符串的意思。常用的方法例如`isBlank`、`isNotBlank`、`isEmpty`、`isNotEmpty`这些我就不做介绍了，判断字符串是否为空，下面我说几个比较好用的功能。
 
 ##### 1. `hasBlank`、`hasEmpty`方法
-就是给定一些字符串，如果一旦有空的就返回true，常用于判断好多字段是哦服有空的（例如web表单数据）。
+就是给定一些字符串，如果一旦有空的就返回true，常用于判断好多字段是否有空的（例如web表单数据）。
+
+**这两个方法的区别是`hasEmpty`只判断是否为null或者空字符串（""），`hasBlank`则会把不可见字符也算做空，`isEmpty`和`isBlank`同理。**
 
 ##### 2. `removePrefix`、`removeSuffix`方法
 这两个是去掉字符串的前缀后缀的，例如去个文件名的扩展名啥。
