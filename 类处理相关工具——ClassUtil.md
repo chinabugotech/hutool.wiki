@@ -25,7 +25,7 @@
 ##### 8.`getClassLoader`和`getContextClassLoader`方法
 后者只是获得当前线程的ClassLoader，前者在获取失败的时候获取`ClassUtil`这个类的ClassLoader。
 
-##### 9. ·newInstance·方法
+##### 9. `newInstance`方法
 实例化对象，封装了`Class.forName(clazz).newInstance()`方法。
 
 ##### 10.`cloneObj`方法
