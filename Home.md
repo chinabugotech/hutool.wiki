@@ -1,3 +1,5 @@
+![封面](http://img.hb.aicdn.com/61f84090279e1aaf49a11301dea2b3f453d2ad9028aaf4-R12vgs_fw658)
+
 #### [前言](https://github.com/looly/hutool/wiki/%E5%89%8D%E8%A8%80)
 
 #### [字符串工具——StrUtil](https://github.com/looly/hutool/wiki/%E5%AD%97%E7%AC%A6%E4%B8%B2%E5%B7%A5%E5%85%B7%E2%80%94%E2%80%94StrUtil)
