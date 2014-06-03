@@ -14,3 +14,5 @@
 [时间工具——DateUtil](https://github.com/looly/hutool/wiki/%E6%97%B6%E9%97%B4%E5%B7%A5%E5%85%B7%E2%80%94%E2%80%94DateUtil)
 
 [类型转换类——Conver](https://github.com/looly/hutool/wiki/%E7%B1%BB%E5%9E%8B%E8%BD%AC%E6%8D%A2%E7%B1%BB%E2%80%94%E2%80%94Conver)
+
+[JDBC的ORM封装——Hutool db](https://github.com/looly/hutool/wiki/JDBC%E7%9A%84ORM%E5%B0%81%E8%A3%85%E2%80%94%E2%80%94Hutool-db)
