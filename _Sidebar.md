@@ -16,3 +16,5 @@
 [类型转换类——Conver](https://github.com/looly/hutool/wiki/%E7%B1%BB%E5%9E%8B%E8%BD%AC%E6%8D%A2%E7%B1%BB%E2%80%94%E2%80%94Conver)
 
 [JDBC的ORM封装——Hutool db](https://github.com/looly/hutool/wiki/JDBC%E7%9A%84ORM%E5%B0%81%E8%A3%85%E2%80%94%E2%80%94Hutool-db)
+
+[单例工具——Singleton](https://github.com/looly/hutool/wiki/%E5%8D%95%E4%BE%8B%E5%B7%A5%E5%85%B7%E2%80%94%E2%80%94Singleton)
