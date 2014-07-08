@@ -18,3 +18,5 @@
 [JDBC的ORM封装——Hutool db](https://github.com/looly/hutool/wiki/JDBC%E7%9A%84ORM%E5%B0%81%E8%A3%85%E2%80%94%E2%80%94Hutool-db)
 
 [单例工具——Singleton](https://github.com/looly/hutool/wiki/%E5%8D%95%E4%BE%8B%E5%B7%A5%E5%85%B7%E2%80%94%E2%80%94Singleton)
+
+[文件工具——FileUtil](https://github.com/looly/hutool/wiki/%E6%96%87%E4%BB%B6%E5%B7%A5%E5%85%B7%E2%80%94%E2%80%94FileUtil)
