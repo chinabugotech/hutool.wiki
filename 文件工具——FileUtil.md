@@ -1,7 +1,7 @@
 ## 简介
 我想在Java工具中，文件操作应该也是使用相当频繁的，但是Java对文件的操作由于牵涉到流，所以较为繁琐，各种Stream也是眼花缭乱，因此大部分项目里的util包中我想都有一个FileUtil的类，而本类就是对众多FileUtil的总结。
 
-## `ls` `listFileNames` `touch` `del` `mkdir` `createTempFile` `copy` `move` 'isExist'
+## Linux命令对应方法
 这些方法都是按照Linux命令来命名的，方便熟悉Linux的用户见名知意，例如：
 
 1. `ls` 返回给定目录的所有文件对象列表，路径可以是相对ClassPath路径或者绝对路径，不可以是压缩包里的路径。
