@@ -22,3 +22,5 @@
 [文件工具——FileUtil](https://github.com/looly/hutool/wiki/%E6%96%87%E4%BB%B6%E5%B7%A5%E5%85%B7%E2%80%94%E2%80%94FileUtil)
 
 [Properties替代——Setting](https://github.com/looly/hutool/wiki/Properties%E6%9B%BF%E4%BB%A3%E2%80%94%E2%80%94Setting)
+
+[Slf4j Logger 的封装——Log](https://github.com/looly/hutool/wiki/Slf4j-Logger-%E7%9A%84%E5%B0%81%E8%A3%85%E2%80%94%E2%80%94Log)
