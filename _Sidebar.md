@@ -20,3 +20,5 @@
 [单例工具——Singleton](https://github.com/looly/hutool/wiki/%E5%8D%95%E4%BE%8B%E5%B7%A5%E5%85%B7%E2%80%94%E2%80%94Singleton)
 
 [文件工具——FileUtil](https://github.com/looly/hutool/wiki/%E6%96%87%E4%BB%B6%E5%B7%A5%E5%85%B7%E2%80%94%E2%80%94FileUtil)
+
+[Properties替代——Setting](https://github.com/looly/hutool/wiki/Properties%E6%9B%BF%E4%BB%A3%E2%80%94%E2%80%94Setting)
