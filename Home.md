@@ -25,3 +25,5 @@
 #### [正则表达式工具类——ReUtil](https://github.com/looly/hutool/wiki/%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F%E5%B7%A5%E5%85%B7%E7%B1%BB%E2%80%94%E2%80%94ReUtil)
 
 #### [定时任务工具——CronUtil](https://github.com/looly/hutool/wiki/%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1%E5%B7%A5%E5%85%B7%E2%80%94%E2%80%94CronUtil)
+
+#### [有界优先队列——BoundedPriorityQueue](https://github.com/looly/hutool/wiki/%E5%AE%9A%E6%97%B6%E4%BB%BB%E5%8A%A1%E5%B7%A5%E5%85%B7%E2%80%94%E2%80%94CronUtil)
