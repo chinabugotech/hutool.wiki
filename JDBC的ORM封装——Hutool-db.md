@@ -139,11 +139,11 @@
 			runner.update(entity, where);
 
 			// 查，生成SQL为 SELECT * FROM `table_name` WHERE WHERE `条件1` = ? 第一个参数为返回的字段列表，如果null则返回所有字段
-			List<Entity> entityList = runner.find(null, where, new EntityHandler());
+			List<Entity> entityList = runner.find(null, where, new EntityListHandler());
 			log.info("{}", entityList);
 
 			// 分页，注意，ANSI SQL中不支持分页！
-			List<Entity> pagedEntityList = runner.page(null, where, 0, 20, new EntityHandler());
+			List<Entity> pagedEntityList = runner.page(null, where, 0, 20, new EntityListHandler());
 			log.info("{}", pagedEntityList);
 
 			// 满足条件的结果数，生成SQL为 SELECT count(1) FROM `table_name` WHERE WHERE `条件1` = ?
@@ -176,11 +176,11 @@
 			session.update(entity, where);
 
 			// 查，生成SQL为 SELECT * FROM `table_name` WHERE WHERE `条件1` = ? 第一个参数为返回的字段列表，如果null则返回所有字段
-			List<Entity> entityList = session.find(null, where, new EntityHandler());
+			List<Entity> entityList = session.find(null, where, new EntityListHandler());
 			log.info("{}", entityList);
 
 			// 分页，注意，ANSI SQL中不支持分页！
-			List<Entity> pagedEntityList = session.page(null, where, 0, 20, new EntityHandler());
+			List<Entity> pagedEntityList = session.page(null, where, 0, 20, new EntityListHandler());
 			log.info("{}", pagedEntityList);
 
 			session.commit();
@@ -195,9 +195,9 @@
 此包中有个叫做`RsHandler`的接口，传入ResultSet对象，返回什么则在handle方法中自己指定。
 实现的类有：
 
-1. EntityHandler 转换为Entity列表
+1. EntityListHandler 转换为Entity列表
 2. NumberHandler 当使用`select count(1)`这类语句的时候，或者返回只有一个结果，且为数字结果的时候，用这个handler
-3. SingleEntityHandler 返回一条记录的时候用这个
+3. EntityHandler 返回一条记录的时候用这个
 
 6. 数据库的一些工具方法汇总 `DbUtil`
 提供一些工具方法，最常用的就是`close`方法了，由于JDK7才把`ResultSet``Statement``PreparedStatement``Connection`这几个接口实现了Closeable接口，所以之前只能判断类型再去关闭，这样一个close方法可以关闭多个对象。
