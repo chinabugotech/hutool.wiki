@@ -1,4 +1,4 @@
-![封面](http://img.hb.aicdn.com/61f84090279e1aaf49a11301dea2b3f453d2ad9028aaf4-R12vgs_fw658)
+![封面](http://looly-blog.qiniudn.com/hutool.jpg)
 
 #### [前言](https://github.com/looly/hutool/wiki/%E5%89%8D%E8%A8%80)
 
