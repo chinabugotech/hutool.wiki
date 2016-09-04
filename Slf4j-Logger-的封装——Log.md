@@ -42,10 +42,17 @@ public class Test {
 		StaticLog.error(log, e, "<-异常对象放前面, 我是一条带参数的error消息 {} {}", "参数1", "参数2");
 	}
 }
+```
+
 总结下来如果日志比较少，可以直接使用静态方法StaticLog.xxx，如果日志量很大，那么首先要构建好Logger，使用：
 
 ```Java
-private static Logger log = LogFacotry.get();
+private static Logger log = LogFactotry.get();
+
+log.debug("This is {} log", Level.DEBUG);
+log.info("This is {} log", Level.INFO);
+log.warn("This is {} log", Level.WARN);
+log.error("This is {} log", Level.ERROR);
 ```
 
 比之前简短了很多，而且随便复制。 
