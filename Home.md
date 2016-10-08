@@ -20,7 +20,7 @@
 
 #### [Properties替代——Setting](https://github.com/looly/hutool/wiki/Properties%E6%9B%BF%E4%BB%A3%E2%80%94%E2%80%94Setting)
 
-#### [Slf4j Logger 的封装——Log](https://github.com/looly/hutool/wiki/Slf4j-Logger-%E7%9A%84%E5%B0%81%E8%A3%85%E2%80%94%E2%80%94Log)
+#### [日志封装——Hutool Log](https://github.com/looly/hutool/wiki/Slf4j-Logger-%E7%9A%84%E5%B0%81%E8%A3%85%E2%80%94%E2%80%94Log)
 
 #### [正则表达式工具类——ReUtil](https://github.com/looly/hutool/wiki/%E6%AD%A3%E5%88%99%E8%A1%A8%E8%BE%BE%E5%BC%8F%E5%B7%A5%E5%85%B7%E7%B1%BB%E2%80%94%E2%80%94ReUtil)
 
